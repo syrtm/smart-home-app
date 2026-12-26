@@ -1,6 +1,6 @@
 # Smart Home App
 
-A Flutter interface for a smart home: device cards, a control screen for each device, and temperature data with warnings. I built it to practise mobile interface design, animations and local storage.
+A Flutter interface for a smart home: device cards, a control screen for each device, and temperature data with warnings. Samet Soysal and I built it together to practise mobile interface design, animations and local storage.
 
 <img src="docs/devices.png" width="320" alt="Device cards for air conditioner, speaker, lamp and router, with this month's electricity usage">
 
@@ -34,4 +34,4 @@ Flutter, Dart, sqflite (SQLite), go_router.
 
 ---
 
-Built by [Selay Yırtımcı](https://syrtm.github.io)
+Built by [Selay Yırtımcı](https://syrtm.github.io) and Samet Soysal
